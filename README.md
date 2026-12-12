@@ -1,11 +1,11 @@
 # RC 1:10 on road car telemetry
 
-## Table of Contents
+## Table of contents
 * [1. Project description](#1-project-description)
 * [2. Schematic](#2-schematic)
-* [3. Implementation and Setup](#3-implementation-and-setup)
-* [4. Log Format](#4-log-format)
-* [5. Post-Processing](#5-post-processing)
+* [3. Implementation and setup](#3-implementation-and-setup)
+* [4. Log format](#4-log-format)
+* [5. Post-processing](#5-post-processing)
 * [6. License](#6-license)
 
 ## 1. Project description
