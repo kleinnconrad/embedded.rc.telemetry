@@ -9,7 +9,7 @@
 
 ![Wiring schematic](Schematic_Graphical.svg)
 
-The pin mapping as a table is in the [main README](../README.md#4-schematic-and-pin-mapping).
+The pin mapping as a table is in the [main README](../README.md#2-schematic-and-pin-mapping).
 
 ## 2. Design Notes
 * **Power:** The RC receiver passes the BEC voltage of the ESC (6.0 V or 7.4 V) to `VIN`. The 3.3 V regulator of the ESP32 board supplies the ESP32 and all peripherals.

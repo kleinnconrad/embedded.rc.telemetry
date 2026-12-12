@@ -6,7 +6,7 @@
 * [3. Known Limitations](#3-known-limitations)
 
 ## 1. Program Logic
-`main_offline.cpp` reads all sensors and appends one record every 500 ms (2 Hz) to `/log.csv` on the microSD card. The record format is described in the [main README](../../README.md#61-log-format).
+`main_offline.cpp` reads all sensors and appends one record every 500 ms (2 Hz) to `/log.csv` on the microSD card. The record format is described in the [main README](../../README.md#4-log-format).
 
 **Setup:**
 * UART 2 is started at 9600 baud on `GPIO 16` (RX) and `GPIO 17` (TX) for the GPS module.
