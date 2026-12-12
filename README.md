@@ -1,21 +1,21 @@
 # RC 1:10 on road car telemetry
 
 ## Table of Contents
-* [1. Project Description and Specifications](#1-project-description-and-specifications)
-* [2. Schematic and Pin Mapping](#2-schematic-and-pin-mapping)
+* [1. Project description](#1-project-description)
+* [2. Schematic](#2-schematic)
 * [3. Implementation and Setup](#3-implementation-and-setup)
   * [3.1 Firmware Compilation and Upload](#31-firmware-compilation-and-upload)
 * [4. Log Format](#4-log-format)
 * [5. Post-Processing](#5-post-processing)
 * [6. License](#6-license)
 
-## 1. Project Description and Specifications
+## 1. Project description
 
 <img src="testrun/vehicle_test/PXL_20260518_144728325.jpg" height="300" alt="Telemetry unit connected to the receiver" />
 
 Local telemetry system for a RC 1:10 on road car (vehicle build: [prototyping.rc.speedrun](https://github.com/kleinnconrad/prototyping.rc.speedrun)). An ESP32 records thermal and dynamic parameters during driving and writes them to a microSD card.
 
-**Recorded Metrics:**
+**Recorded metrics:**
 * **Temperature:** Motor and ESC temperature via two DS18B20 sensors on a shared 1-Wire bus. Measuring range -55 °C to +125 °C, accuracy ±0.5 °C (-10 °C to +85 °C), 12-bit resolution.
 * **RPM:** Driveshaft RPM via a Hall sensor and a neodymium magnet (one pulse per revolution), counted by the ESP32 hardware pulse counter (PCNT).
 * **Position and Speed:** Latitude, longitude and speed over ground from a u-blox NEO-7M GPS module (NMEA 0183, 9600 baud). The module runs at its default update rate of 1 Hz; the firmware does not reconfigure it.
@@ -23,7 +23,7 @@ Local telemetry system for a RC 1:10 on road car (vehicle build: [prototyping.rc
 **Architecture Variant:**
 * Offline logging to a local microSD card. No data is transmitted over wireless networks, which avoids latencies and connection drops. An earlier variant with LTE/MQTT streaming was discontinued.
 
-## 2. Schematic and Pin Mapping
+## 2. Schematic
 
 ![Wiring schematic](schematic/Schematic_Graphical.svg)
 
